@@ -1,0 +1,7 @@
+fastapi
+pymupdf
+pydantic
+numpy
+opencv-python
+uvicorn
+python-dotenv

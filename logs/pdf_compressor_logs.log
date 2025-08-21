@@ -1,0 +1,133 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\srava\\Compressor_Service']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [4176] using StatReload
+INFO:     Started server process [1736]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1736]
+INFO:     Stopping reloader process [4176]
+Terminate batch job (Y/N)? INFO:     Will watch for changes in these directories: ['C:\\Users\\srava\\Compressor_Service']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [19992] using StatReload
+INFO:     Started server process [16324]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+MuPDF error: format error: non-page object in page tree
+
+MuPDF error: syntax error: no XObject subtype specified
+
+INFO:     127.0.0.1:53406 - "POST /compressor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64520 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64752 - "GET / HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16324]
+INFO:     Stopping reloader process [19992]
+Terminate batch job (Y/N)? INFO:     Will watch for changes in these directories: ['C:\\Users\\srava\\Compressor_Service']
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     Started reloader process [13076] using StatReload
+INFO:     Started server process [15040]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:50090 - "POST /compressor HTTP/1.1" 401 Unauthorized
+MuPDF error: format error: non-page object in page tree
+
+MuPDF error: syntax error: no XObject subtype specified
+
+INFO:     127.0.0.1:50097 - "POST /compressor HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'auth.py'. Reloading...
+ INFO:     127.0.0.1:56528 - "POST /compressor HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56535 - "POST /compressor HTTP/1.1" 401 Unauthorized
+MuPDF error: format error: non-page object in page tree
+
+MuPDF error: syntax error: no XObject subtype specified
+
+MuPDF error: format error: non-page object in page tree
+
+INFO:     Shutting down
+INFO:     Waiting for connections to close. (CTRL+C to force quit)
+MuPDF error: syntax error: no XObject subtype specified
+
+INFO:     127.0.0.1:63497 - "POST /compressor HTTP/1.1" 200 OK
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15040]
+INFO:     Started server process [15092]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'BASE64TOPDF.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15092]
+INFO:     Started server process [16000]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'BASE64TOPDF.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16000]
+INFO:     Started server process [15240]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'PDF_TO_BASE64.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15240]
+INFO:     Started server process [11464]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'PDF_TO_BASE64.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11464]
+INFO:     Started server process [20820]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'PDF_TO_BASE64.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20820]
+INFO:     Started server process [14056]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'PDF_TO_BASE64.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for connections to close. (CTRL+C to force quit)
+INFO:     127.0.0.1:54013 - "POST /compressor HTTP/1.1" 200 OK
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [14056]
+INFO:     Started server process [10976]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'BASE64_TO_PDF.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10976]
+INFO:     Started server process [10588]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'BASE64_TO_PDF.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10588]
+INFO:     Started server process [22444]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22444]
+INFO:     Stopping reloader process [13076]
+Terminate batch job (Y/N)? 
