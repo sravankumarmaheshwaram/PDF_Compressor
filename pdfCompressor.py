@@ -25,12 +25,14 @@ def pdf_compress(input_data: PDFInput, _: str = Depends(verify_api_key)):
         page = doc[page_num]
         pix = page.get_pixmap(dpi=155)
 
-        png_bytes = pix.tobytes("png")
-        img_array = np.frombuffer(png_bytes, dtype=np.uint8)
-        img = cv2.imdecode(img_array, cv2.IMREAD_COLOR)
+        img_array = np.frombuffer(pix.samples, dtype=np.uint8)
+        imag_array = img_array.reshape(pix.height, pix.width, pix.n)
+
+        if pix.n == 4:
+            imag_array = cv2.cvtColor(imag_array,cv2.COLOR_RGBA2RGB)
 
         # Denoising
-        img = cv2.bilateralFilter(img, d=5, sigmaColor=30, sigmaSpace=30)
+        img = cv2.bilateralFilter(imag_array, d=5, sigmaColor=30, sigmaSpace=30)
 
         # Sharpening
         blur = cv2.GaussianBlur(img, (0, 0), 3)
@@ -43,6 +45,9 @@ def pdf_compress(input_data: PDFInput, _: str = Depends(verify_api_key)):
         rect = page.rect
         new_page = new_doc.new_page(width=rect.width, height=rect.height)
         new_page.insert_image(rect, stream=encoded_img.tobytes())
+
+        #Deleting variables to freeup memory
+        del pix,img,sharpened, blur, encoded_img
 
     pdf_bytes = new_doc.write()
     doc.close()
